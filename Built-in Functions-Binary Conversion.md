@@ -10,7 +10,7 @@ To write a Python program to convert the number **16** into its **binary represe
 
 ## 🧾 Program
 ~~~
-=16
+a=16
 s=bin(a)
 print(s)
 ~~~
